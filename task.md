@@ -2,4 +2,5 @@
 
 ##pending tasks
 []read git documentation
-[]practice git commit
+[]Practice git commit
+[]Learn git diff
